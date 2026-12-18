@@ -2,6 +2,9 @@
 
 > 一份表格，一页洞察。
 
+**在线体验：** <https://shuhui-studio.streamlit.app>  
+**GitHub 仓库：** <https://github.com/vow-v/shuhui-studio>
+
 数绘是一个用 **Streamlit** 构建的数据探索 Web 应用。上传 CSV / TSV 后，它会自动识别日期、类别和数值字段，生成关键指标、趋势图、结构占比、领跑者排行和三条自动计算的线索。内置示例数据可以直接体验。
 
 ![数绘 ShuHui 界面预览](docs/preview.png)
